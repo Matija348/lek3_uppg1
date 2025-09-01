@@ -28,3 +28,44 @@ public class Tivoli {
             int kostnad = 0;
             boolean villkorOk = true;
 
+            // Bestäm regler för varje attraktion
+            switch (val) {
+                case 1: // Cirkuskarusellen
+                    kostnad = 2;
+                    break;
+                case 2: // Berg-och-dalbanan
+                    kostnad = 4;
+                    kravLangd = 140;
+                    System.out.print("Ange din längd (cm): ");
+                    int langd = scanner.nextInt();
+                    if (langd < kravLangd) {
+                        villkorOk = false;
+                        System.out.println("Tyvärr! Du måste vara minst " + kravLangd + " cm lång.");
+                    }
+                    break;
+                case 3: // Hästkarusell
+                    kostnad = 3;
+                    kravAlder = 7;
+                    System.out.print("Ange din ålder: ");
+                    int alderH = scanner.nextInt();
+                    if (alderH < kravAlder) {
+                        villkorOk = false;
+                        System.out.println("Tyvärr! Du måste vara minst " + kravAlder + " år.");
+                    }
+                    break;
+                case 4: // Spökhuset
+                    kostnad = 3;
+                    kravAlder = 10;
+                    System.out.print("Ange din ålder: ");
+                    int alderS = scanner.nextInt();
+                    if (alderS < kravAlder) {
+                        villkorOk = false;
+                        System.out.println("Tyvärr! Du måste vara minst " + kravAlder + " år.");
+                    }
+                    break;
+                default:
+                    System.out.println("Ogiltigt val!");
+                    villkorOk = false;
+            }
+
+
