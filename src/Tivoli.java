@@ -17,3 +17,14 @@ public class Tivoli {
             System.out.println("5. Avsluta");
             System.out.print("Ditt val: ");
             int val = scanner.nextInt();
+
+             if (val == 5) {
+                System.out.println("Tack för besöket! Du hade " + kuponger + " kuponger kvar.");
+                break;
+            }
+
+            int kravAlder = 0;
+            int kravLangd = 0;
+            int kostnad = 0;
+            boolean villkorOk = true;
+
