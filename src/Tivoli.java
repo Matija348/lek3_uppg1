@@ -68,4 +68,23 @@ public class Tivoli {
                     villkorOk = false;
             }
 
+             // Om villkor är ok och kuponger räcker
+            if (villkorOk) {
+                if (kuponger >= kostnad) {
+                    kuponger -= kostnad;
+                    System.out.println("Du fick åka! -" + kostnad + " kuponger. Kvar: " + kuponger);
+                } else {
+                    System.out.println("Tyvärr! Du har inte tillräckligt med kuponger.");
+                }
+            }
+        }
+
+        if (kuponger == 0) {
+            System.out.println("\nDina kuponger är slut! Tack för att du åkte med oss!");
+        }
+
+        scanner.close();
+    }
+}
+
 
